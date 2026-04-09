@@ -1,0 +1,72 @@
+PENNY LE FANG
+Seattle, WA | 415-412-5589
+fangle0121@gmail.com | LinkedIn
+Software Development Engineer | Backend & Cloud Infrastructure
+Software Development Engineer and systems architect with 4 years at Amazon Games, specializing in Cloud Automation
+(AWS), infrastructure development for business workflows, serverless tools, and pipeline integration for internal team
+platforms.
+SKILLS
+Cloud Infrastructure: AWS (CDK, EC2, S3, RDS, Route 53, ALB/NLB), Infrastructure-as-Code (IaC), VPC Networking
+Systems & Reliability: Distributed Systems, Serverless Architecture, Telemetry/Monitoring (CloudWatch), CI/CD Pipelines
+Core Engineering: Data Structures & Algorithms, RESTful APIs, Backend Systems Automation
+PROGRAMMING LANGUAGES
+Most Proficient: Python
+Professional Experience: Typescript, Golang, C#
+Frontend/Frameworks: FastAPI, React
+PROFESSIONAL EXPERIENCE
+Amazon, Seattle, WA March 2022 - January 2026
+Software Engineer, Localization (Infrastructure & System Automation)
+● Engineered distributed data pipelines and automated serverless workflows using Python and AWS Lambda,
+reducing operational manual effort by 25x and accelerating content delivery across multiple products.
+● Served as a full-stack engineer for internal operations platforms, implementing REST APIs and user-facing
+features, integration tests, monitoring, and error-handling logic to improve platform reliability and user
+experience, as well as leveraging AI coding assistants to enhance development productivity.
+● Accelerated the adoption of Generative AI within the localization domain by enabling critical GenAI pipeline
+testing across multiple product lines, which saved about $70k in projected yearly expenses.
+● Managed the infrastructure lifecycle by deploying, maintaining, hosting, and supporting core translation
+software on AWS virtual servers(including EC2/RDS/SQL), maintaining its 99.9% availability through proactive
+monitoring through CloudWatch for the daily use of the core localization team and content release.
+● Redesigned core system architecture using AWS CDK, migrating legacy pipelines to modern CI/CD infrastructures,
+and optimizing API usability for internal developer teams.
+● Performed Root Cause Analysis for production incidents, utilizing observability tools like CloudWatch, SQS DLQ to
+diagnose and resolve complex distributed issues, including Lambda execution timeouts/failures and
+asynchronous processing bottlenecks.
+● Designed and implemented complex traffic routing using Route 53 (DNS), Application Load Balancers (ALB), and
+Network Load Balancers (NLB) to ensure seamless traffic distribution to EC2 fleets for various client-server
+connections and to integrate with AWS Certificate Manager (ACM) for automated SSL/TLS renewal and
+zero-downtime certificate rotation.
+● Authored comprehensive system design documents covering network topology(VPCs, Private Subnets, Security
+Groups, etc), EC2/DynamoDB hosting, securing customer-facing and integration endpoints strategy (AWS WAF,
+IAM, SSL/TLS Termination), as well as network configurations.
+● Led technical feasibility assessments for GenAI infrastructure integration within distributed data pipelines,
+defining system requirements and enabling model testing across multiple product lines.
+● Enhanced team velocity and domain expertise by driving technical integrations between the core pipeline and
+external game studios/teams (Website, Marketing, QA).
+● Educated and guided the TechOps team on localization architecture for improved system support.
+Venga Global, San Francisco, CA June 2015 - April 2020
+Localization Engineer
+● Led and centralized complex and high-profile engineering processes for Web and Software L10n projects of
+critical accounts.
+● Facilitated designing, building, and validating localization pipelines.
+● Initiated automation solutions for various software localization, internationalization, and translation projects
+using Python, which drove down manual processing time 25 times and increased the profit margin by
+approximately 30%.
+● Programmed Validator Programs for Data-serialization files, used by PMs and Engineers.
+● Designed and coded the Sketch Localization Tool, which builds the target language sketch files.
+● Created Plugins for the Computer-Assisted Translation (CAT) tool, used by PMs.
+● Wrote the Audio Data Collection Automation Modules to automate the generation of deliverables.
+● Managed and maintained the company's Drupal connector and prepared demos for the client.
+● Built and maintained translation data Downloaders (through API) & Converters (to data-serialization files) for
+Google Excels and other Translation Management Systems (TMS).
+EDUCATION
+M.S. Engineering Management, International Technological University, Santa Clara
+M.S. Computer Science, International Technological University, Santa Clara, CA
+M.A. Translation and Localization Project Management Translation and Localization Project Management, Middlebury
+Institute of International Studies at Monterey, Monterey, CA
+Merit Scholarship
+M.A. Teaching English to Speakers of Other Languages, Michigan State University, East Lansing, MI
+Teaching Assistant Scholarship
+CERTIFICATES
+AWS Infrastructure as Code for Software Developers
+Python and Django Full Stack Web Developer Bootcamp
+Software Processes and Agile Practices

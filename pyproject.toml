@@ -1,0 +1,15 @@
+[project]
+name = "pf-toolkit-ai"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi[standard]>=0.135.3",
+    "google-genai>=1.71.0",
+    "google-generativeai>=0.8.6",
+    "loguru>=0.7.3",
+    "pip>=26.0.1",
+    "pydantic>=2.12.5",
+    "python-jobspy>=1.1.82",
+]
